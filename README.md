@@ -3,7 +3,7 @@
 **Show the pull requests you got merged into other people's projects.** upstream-card builds an SVG card and a markdown list of your merged PRs in other people's public repositories, for your GitHub profile README. It runs as a GitHub Action or a CLI and has zero dependencies.
 
 <p align="center">
-  <img src="examples/JROtto5-auto.svg" alt="upstream-card example: 14 PRs merged into 6 other projects" width="495">
+  <img src="examples/JROtto5-auto.svg" alt="upstream-card example: 85 PRs merged into 20 other projects" width="495">
 </p>
 
 Most profile stat cards count everything: your own repos, forks, commits to scratch projects. Maintainers and hiring managers mostly want to know something else: **did other projects accept your work?** upstream-card counts only that. It shows PRs that were **merged**, into **public** repositories you **don't own**, grouped by project with stars and language.

@@ -1,19 +1,69 @@
-**14 pull requests merged into 6 other projects.**
+**85 pull requests merged into 20 other projects.**
 
-- **[gkjohnson/three-mesh-bvh](https://github.com/gkjohnson/three-mesh-bvh)** (JavaScript · ★ 3.6k): 7 merged
+- **[lutris/lutris](https://github.com/lutris/lutris)** (Python · ★ 11k): 15 merged
+  - [fix(sysinfo): copy the system info in English](https://github.com/lutris/lutris/pull/7114) (2026-12-21)
+  - [fix(gui): let the main window shrink back after being maximized](https://github.com/lutris/lutris/pull/7077) (2026-12-12)
+  - [fix(library_sync): don't add a game twice when the remote library lists it twice](https://github.com/lutris/lutris/pull/7079) (2026-12-12)
+  - and 12 more, the oldest is your 🌱 first contribution (2026-11-07)
+- **[gkjohnson/three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer)** (JavaScript · ★ 2.3k): 11 merged
+  - [WebGPU: Leave the alpha test reads out of the traversal when no material is transparent or alpha te…](https://github.com/gkjohnson/three-gpu-pathtracer/pull/1037) (2026-12-22)
+  - [WebGPUPathTracer: Defer the reset clears to the next render](https://github.com/gkjohnson/three-gpu-pathtracer/pull/1076) (2026-12-22)
+  - [WebGPU: Leave the emissive triangle light sampling out of the kernels when nothing emits](https://github.com/gkjohnson/three-gpu-pathtracer/pull/1050) (2026-12-03)
+  - and 8 more, the oldest is your 🌱 first contribution (2026-11-26)
+- **[flightlessmango/MangoHud](https://github.com/flightlessmango/MangoHud)** (C · ★ 9.4k): 9 merged
+  - [fps_metrics: don't drop percentiles under a comma locale](https://github.com/flightlessmango/MangoHud/pull/2232) (2026-12-28)
+  - [next: expose RAM temperature as RAM, TEMP](https://github.com/flightlessmango/MangoHud/pull/2251) (2026-12-10)
+  - [next: add cpu_sensor option](https://github.com/flightlessmango/MangoHud/pull/2229) (2026-12-10)
+  - and 6 more, the oldest is your 🌱 first contribution (2026-11-05)
+- **[gkjohnson/three-mesh-bvh](https://github.com/gkjohnson/three-mesh-bvh)** (JavaScript · ★ 3.7k): 9 merged
+  - [Workers: Size SharedArrayBuffer copies from the array](https://github.com/gkjohnson/three-mesh-bvh/pull/1002) (2026-11-19)
+  - [Workers: Copy the geometry buffers by default instead of transferring them](https://github.com/gkjohnson/three-mesh-bvh/pull/979) (2026-11-19)
   - [PointsBVH, LineBVH: Scale the raycast threshold by the world scale on r188+](https://github.com/gkjohnson/three-mesh-bvh/pull/983) (2026-11-17)
-  - [BVHComputeData: Add "oct16" and "2x16float" packed attribute types](https://github.com/gkjohnson/three-mesh-bvh/pull/982) (2026-11-13)
-  - [BVHComputeData: Pack the index and attributes into one geometry buffer, add getTriangleIndices](https://github.com/gkjohnson/three-mesh-bvh/pull/980) (2026-11-12)
-  - and 4 more, the oldest is your 🌱 first contribution (2026-11-06)
-- **[lutris/lutris](https://github.com/lutris/lutris)** (Python · ★ 10k): 3 merged
-  - [fix(wine): keep the Templates folder in desktop integration](https://github.com/lutris/lutris/pull/7010) (2026-11-12)
-  - [fix(po): repair the Pango markup in five translations](https://github.com/lutris/lutris/pull/7006) (2026-11-07)
-  - [fix(wine): don't move a plain Wine prefix to Proton on fallback](https://github.com/lutris/lutris/pull/7004) (2026-11-07) · 🌱 first contribution
+  - and 6 more, the oldest is your 🌱 first contribution (2026-11-06)
+- **[libgit2/pygit2](https://github.com/libgit2/pygit2)** (Python · ★ 1.7k): 9 merged
+  - [Fix a leak when Filter.check() raises Passthrough](https://github.com/libgit2/pygit2/pull/1551) (2026-12-30)
+  - [Fix a missing None incref in Filter.check()](https://github.com/libgit2/pygit2/pull/1544) (2026-12-30)
+  - [Raise TypeError for bytes paths in pgit_borrow_fsdefault](https://github.com/libgit2/pygit2/pull/1538) (2026-12-29)
+  - and 6 more, the oldest is your 🌱 first contribution (2026-12-19)
+- **[gitpython-developers/GitPython](https://github.com/gitpython-developers/GitPython)** (Python · ★ 5.2k): 8 merged
+  - [fix(remote): keep push results for sources that are not refs](https://github.com/gitpython-developers/GitPython/pull/2364) (2026-11-26)
+  - [fix(submodule): resolve `branch = .` in the branch accessors](https://github.com/gitpython-developers/GitPython/pull/2365) (2026-11-26)
+  - [fix(submodule): read `branch` as a string when re-reading `.gitmodules`](https://github.com/gitpython-developers/GitPython/pull/2363) (2026-11-25)
+  - and 5 more, the oldest is your 🌱 first contribution (2026-11-22)
+- **[DavidoTek/ProtonUp-Qt](https://github.com/DavidoTek/ProtonUp-Qt)** (Python · ★ 2.1k): 5 merged
+  - [Handle release fetch errors in the install dialog](https://github.com/DavidoTek/ProtonUp-Qt/pull/685) (2026-12-10)
+  - [Keep compatibility tools that share a sort key in the installed list](https://github.com/DavidoTek/ProtonUp-Qt/pull/682) (2026-12-07)
+  - [Show an error when a downloaded Proton archive fails its checksum](https://github.com/DavidoTek/ProtonUp-Qt/pull/672) (2026-12-04)
+  - and 2 more, the oldest is your 🌱 first contribution (2026-11-19)
+- **[domcyrus/rustnet](https://github.com/domcyrus/rustnet)** (Rust · ★ 6k): 3 merged
+  - [fix(dpi): drop trailing NULs from the DHCP host name](https://github.com/domcyrus/rustnet/pull/760) (2026-11-28)
+  - [fix(dpi): keep STUN SOFTWARE when the byte cap splits a character](https://github.com/domcyrus/rustnet/pull/753) (2026-11-26)
+  - [feat(ui): add Alt+Left/Alt+Right tab history](https://github.com/domcyrus/rustnet/pull/752) (2026-11-25) · 🌱 first contribution
+- **[gabrie30/ghorg](https://github.com/gabrie30/ghorg)** (Go · ★ 2.2k): 3 merged
+  - [Mask every form of the token flag in logged reclone commands](https://github.com/gabrie30/ghorg/pull/745) (2026-12-29)
+  - [Ignore empty and space-padded entries in topic and language filters](https://github.com/gabrie30/ghorg/pull/731) (2026-12-17)
+  - [Ignore empty and space-padded entries in match prefix lists](https://github.com/gabrie30/ghorg/pull/730) (2026-12-16) · 🌱 first contribution
+- **[pest-parser/pest](https://github.com/pest-parser/pest)** (Rust · ★ 5.4k): 2 merged
+  - [Accept a leading `|` in nested expressions instead of panicking](https://github.com/pest-parser/pest/pull/1247) (2026-12-12)
+  - [Return grammar errors instead of panicking on bad escapes and PEEK indices](https://github.com/pest-parser/pest/pull/1245) (2026-12-04) · 🌱 first contribution
+- **[tox-dev/tox](https://github.com/tox-dev/tox)** (Python · ★ 4k): 2 merged
+  - [🐛 fix(depends): name only the cycle in the circular dependency error](https://github.com/tox-dev/tox/pull/4479) (2026-11-30)
+  - [📝 docs(usage): name the TOML section in the override example](https://github.com/tox-dev/tox/pull/4464) (2026-11-28) · 🌱 first contribution
+- **[SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine)** (C++ · ★ 46k): 1 merged
+  - [fix(linux/audio): reuse virtual sinks that have no owner module](https://github.com/SunshineStream/Sunshine/pull/6145) (2026-12-27) · 🌱 first contribution
+- **[pnpm/pnpm](https://github.com/pnpm/pnpm)** (Rust · ★ 37k): 1 merged
+  - [fix(config): expand home-relative cache directory](https://github.com/pnpm/pnpm/pull/18460) (2026-11-26) · 🌱 first contribution
+- **[atuinsh/atuin](https://github.com/atuinsh/atuin)** (Rust · ★ 33k): 1 merged
+  - [fix(import): keep a literal \n in fish history commands](https://github.com/atuinsh/atuin/pull/4825) (2026-12-03) · 🌱 first contribution
 - **[maplibre/maplibre-gl-js](https://github.com/maplibre/maplibre-gl-js)** (TypeScript · ★ 12k): 1 merged
   - [fix: draw the text halo in a separate pass for cursive scripts](https://github.com/maplibre/maplibre-gl-js/pull/9009) (2026-11-16) · 🌱 first contribution
-- **[flightlessmango/MangoHud](https://github.com/flightlessmango/MangoHud)** (C · ★ 9.3k): 1 merged
-  - [cpu: add cpu_max_core_load to show the busiest core's load](https://github.com/flightlessmango/MangoHud/pull/2198) (2026-11-05) · 🌱 first contribution
-- **[colyseus/colyseus](https://github.com/colyseus/colyseus)** (TypeScript · ★ 7.6k): 1 merged
+- **[colyseus/colyseus](https://github.com/colyseus/colyseus)** (TypeScript · ★ 7.7k): 1 merged
   - [fix(core): don't report a room as full when its seat reservation fails](https://github.com/colyseus/colyseus/pull/1001) (2026-11-10) · 🌱 first contribution
+- **[mtkennerly/ludusavi](https://github.com/mtkennerly/ludusavi)** (Rust · ★ 6.8k): 1 merged
+  - [Don't panic when a restore title is no longer in the manifest](https://github.com/mtkennerly/ludusavi/pull/714) (2026-12-27) · 🌱 first contribution
+- **[visgl/luma.gl](https://github.com/visgl/luma.gl)** (TypeScript · ★ 2.5k): 1 merged
+  - [feat(engine): opt in to padding three-component vertex formats](https://github.com/visgl/luma.gl/pull/4265) (2026-12-11) · 🌱 first contribution
 - **[supabase/supavisor](https://github.com/supabase/supavisor)** (Elixir · ★ 2.3k): 1 merged
   - [fix: send a NOTICE for startup options that aren't forwarded to the database](https://github.com/supabase/supavisor/pull/1273) (2026-11-13) · 🌱 first contribution
+- **[colyseus/schema](https://github.com/colyseus/schema)** (TypeScript · ★ 175): 1 merged
+  - [Encoder: clear error when a field shadows its @type() accessor](https://github.com/colyseus/schema/pull/256) (2026-12-09) · 🌱 first contribution
